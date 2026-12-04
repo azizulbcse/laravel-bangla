@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this package are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - 2026-12-04
+
+### Added
+- `Bangla::taka()` and `Bangla::number()` — lakh/crore grouping, Bangla or English digits, half-up rounding, precise string amounts.
+- `Bangla::inWords()` and `Bangla::words()` — amounts and numbers in Bangla words (কোটি, লক্ষ, হাজার, শত; পয়সা).
+- `Bangla::digits()` and `Bangla::toEnglishDigits()`.
+- `Bangla::date()`, `dateTime()`, `dayName()`, `monthName()`, `monthRange()` and `ago()`.
+- `BdPhone::normalize()`, `isValid()`, `international()`, `format()` and `operator()`.
+- Laravel: auto-discovered service provider, Blade directives (`@taka`, `@takaInWords`, `@banglaDigits`, `@banglaDate`), the `bd_mobile` rule and `BdMobile` rule object with English and Bangla messages, and helper functions.
+
+[1.0.0]: https://github.com/azizulbcse/laravel-bangla/releases/tag/v1.0.0

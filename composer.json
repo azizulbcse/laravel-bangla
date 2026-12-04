@@ -1,0 +1,61 @@
+{
+    "name": "fringebyte/laravel-bangla",
+    "description": "Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট লক্ষ … টাকা মাত্র), Bangla digits and dates, Bangladeshi mobile numbers.",
+    "keywords": ["bangla", "bengali", "bangladesh", "taka", "bdt", "number-to-words", "lakh", "crore", "laravel", "mobile-number", "validation"],
+    "homepage": "https://github.com/azizulbcse/laravel-bangla",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Md. Azizul Haque Sohel",
+            "homepage": "https://fringebytetech.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/azizulbcse/laravel-bangla/issues",
+        "source": "https://github.com/azizulbcse/laravel-bangla"
+    },
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "suggest": {
+        "illuminate/support": "Blade directives, the bd_mobile validation rule and auto-discovery in Laravel"
+    },
+    "autoload": {
+        "psr-4": {
+            "FringeByte\\Bangla\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FringeByte\\Bangla\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse",
+        "format": "pint"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FringeByte\\Bangla\\BanglaServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
