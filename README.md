@@ -9,7 +9,7 @@ Bangla for PHP &amp; Laravel — Taka in lakh/crore, amounts in words, Bangla di
   <a href="https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml/badge.svg" /></a>
   <a href="https://packagist.org/packages/fringebyte/laravel-bangla"><img alt="Latest version on Packagist" src="https://img.shields.io/packagist/v/fringebyte/laravel-bangla.svg" /></a>
   <img alt="PHP 8.2+" src="https://img.shields.io/badge/PHP-8.2%2B-777BB4" />
-  <img alt="Laravel 11 – 13" src="https://img.shields.io/badge/Laravel-11%20%E2%80%93%2013-FF2D20" />
+  <img alt="Laravel 12 – 13" src="https://img.shields.io/badge/Laravel-12%20%E2%80%93%2013-FF2D20" />
   <img alt="PHPStan level max" src="https://img.shields.io/badge/PHPStan-level%20max-2a5ea7" />
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-green" /></a>
 </p>
@@ -165,7 +165,7 @@ composer analyse   # PHPStan, level max
 composer format    # Laravel Pint
 ```
 
-CI runs the suite on PHP 8.2 – 8.5 with Laravel 11, 12 and 13.
+CI runs the suite on PHP 8.2 – 8.5 with Laravel 12 and 13.
 
 ## Roadmap
 
